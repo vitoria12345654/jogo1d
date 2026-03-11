@@ -1,0 +1,12 @@
+[
+null,
+{"id":1,"expanded":true,"name":"floresta","order":1,"parentId":0,"scrollX":819,"scrollY":448},
+{"id":2,"expanded":true,"name":"antes da torre de newton","order":3,"parentId":6,"scrollX":832,"scrollY":640},
+{"id":3,"expanded":true,"name":"mapa1","order":6,"parentId":6,"scrollX":832,"scrollY":640},
+null,
+{"id":5,"expanded":false,"name":"mapa2","order":7,"parentId":3,"scrollX":832,"scrollY":640},
+{"id":6,"expanded":true,"name":"MAP006","order":2,"parentId":0,"scrollX":832,"scrollY":640},
+{"id":7,"expanded":true,"name":"mapa da localidade da torre","order":4,"parentId":2,"scrollX":832,"scrollY":640},
+{"id":8,"expanded":true,"name":"perto da torre","order":5,"parentId":7,"scrollX":832,"scrollY":640},
+{"id":9,"expanded":true,"name":"ponte","order":8,"parentId":3,"scrollX":819,"scrollY":448}
+]
